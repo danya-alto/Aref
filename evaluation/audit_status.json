@@ -1,0 +1,11 @@
+{
+  "status": "incomplete",
+  "total_active_policies": 20,
+  "expected_comparisons": 190,
+  "completed_comparisons": 190,
+  "verified_comparisons": 189,
+  "unverified_comparisons": 1,
+  "model_request_batches": 38,
+  "note": "All 190 policy pairs were compared. One finding failed exact quotation validation. The results require human review.",
+  "report_file": "data/audit_results.json"
+}

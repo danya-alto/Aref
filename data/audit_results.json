@@ -1,0 +1,3626 @@
+{
+  "status": "incomplete",
+  "total_active_policies": 20,
+  "expected_comparisons": 190,
+  "completed_comparisons": 190,
+  "model_pair_results_received": 190,
+  "verified_comparisons": 189,
+  "unique_pair_results": 190,
+  "missing_pairs": [],
+  "duplicate_pair_count": 0,
+  "unrequested_pairs": [],
+  "batch_errors": [],
+  "model_request_batch_size": 5,
+  "model_request_batches": 38,
+  "potential_conflicts": [
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-018",
+      "relationship": "conflict",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "يوجد تعارض بين ساعات العمل الرسمية الثابتة المحددة من 8:00 صباحاً إلى 4:00 مساءً في السياسة الأولى وبين السماح ببدء الدوام من الساعة 7:00 صباحاً في سياسة الدوام المرن، حيث يتعارض وقت الحضور المبكر مع الإطار الزمني الرسمي الثابت لجميع الموظفين بدوام كامل ما لم تُستثنى الفئات المرنة بشكل صريح.",
+      "conditions_and_exceptions": "نطاق HR-001 يطبق على جميع الموظفين بدوام كامل، بينما نطاق HR-018 يقتصر على الموظفين المعتمد لهم الدوام المرن مع استثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "هل تُعتبر سياسة الدوام المرن استثناءً رسمياً ومعتمداً يغني المشمولين بها عن الالتزام بساعات العمل الثابتة الواردة في HR-001؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-019",
+      "relationship": "conflict",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "تتعارض السياسة الأولى التي تحدد نهاية الدوام الساعة 4:00 مساءً مع سياسة الدوام المرن التي تتيح لجميع الموظفين بدء الدوام حتى الساعة 10:00 صباحاً، مما يعني امتداد العمل حتى الساعة 6:00 مساءً لإكمال الثماني ساعات، وهو ما يتناقض مع ساعات العمل الرسمية المحددة.",
+      "conditions_and_exceptions": "نطاق HR-001 يشمل جميع الموظفين بدوام كامل، ونطاق HR-019 يشمل جميع الموظفين بدون استثناءات محددة في القاعدة.",
+      "clarification_needed": "هل تم تعديل ساعات العمل الرسمية لتتوافق مع إمكانية بدء الدوام حتى الساعة 10:00 صباحاً لجميع الموظفين؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-018",
+      "relationship": "conflict",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "توجد حالة غير واضحة أو تعارض محتمل إذا طبق الدوام المرن؛ حيث إن فترة السماح مرتبطة ببداية الدوام الثابتة (15 دقيقة بعد بداية الدوام)، بينما الدوام المرن يتيح للموظف بدء دوامه في أي وقت بين 7:00 و9:00 صباحاً، مما يجعل احتساب بداية الدوام وفترة السماح مبكراً أو متأخراً غير محدد المعالم.",
+      "conditions_and_exceptions": "فترة السماح لجميع الموظفين بدوام كامل (باستثناء الوظائف ذات الحضور المدد)، والدوام المرن يشمل الموظفين المعتمد لهم مع استثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "كيف تُحتسب فترة السماح بالتأخير (15 دقيقة) للموظفين المشمولين بالدوام المرن والذين يبدؤون عملهم في أوقات متفاوتة بين 7:00 و9:00 صباحاً؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-007",
+      "relationship": "conflict",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "توجد تعارض بين السياسة الأولى التي تحدد الحد الأقصى للعمل عن بُعد بيومين في الأسبوع، والسياسة الثانية التي تسمح بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع.",
+      "conditions_and_exceptions": "كلا السياسيتين تنطبقان على الوظائف التي يمكن تنفيذ مهامها عن بُعد وتتطلبان موافقة المدير المباشر.",
+      "clarification_needed": "هل الحد الأقصى المعتمد للعمل عن بُعد هو يومان أم ثلاثة أيام في الأسبوع؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-006",
+      "relationship": "conflict",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "explanation": "تتعارض السياسة الأولى مع الثانية، حيث تمنع الأولى العمل عن بُعد يوم الخميس تماماً بينما تجيزه الثانية بموافقة المدير المباشر.",
+      "conditions_and_exceptions": "تنطبق السياسة الأولى على جميع الموظفين باستثناء من يحصل على موافقة مدير الموارد البشرية، بينما تجيز الثانية العمل عن بُعد بموافقة المدير المباشر.",
+      "clarification_needed": "هل تُلغي موافقة مدير الموارد البشرية الحظر المفروض يوم الخميس، وهل صلاحية المدير المباشر كافية وحدها؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-010",
+      "relationship": "conflict",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "توجد معارضة واضحة بين المدد الزمنية المطلوبة لتقديم طلب الإجازة السنوية حيث تحدد إحداهما خمسة أيام والأخرى عشرة أيام عمل.",
+      "conditions_and_exceptions": "تتطلب السياسة HR-010 عشرة أيام كحد أدنى للإشعار دون تحديد استثناءات واضحة تتعارض مع المدة الأقصر في قواعد أخرى.",
+      "clarification_needed": "هل المدة المعتمدة لتقديم طلب الإجازة السنوية هي خمسة أيام أم عشرة أيام عمل؟",
+      "verified": false,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": false,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      },
+      "human_review_reason": "Invented/unrequested or duplicate pair, ID mismatch, or evidence quotation failed exact-text validation."
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-010",
+      "relationship": "conflict",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "توجد معارضة مباشرة في المدة الزمنية المطلوبة لتقديم طلب الإجازة السنوية (خمسة أيام مقابل عشرة أيام)، مما يمنع تطبيق الاثنتين معاً على نفس الطلب.",
+      "conditions_and_exceptions": "تطبق كلتا السياسات على جميع الموظفين للإجازة السنوية مع اختلاف في فترة الإشعار المطلوبة.",
+      "clarification_needed": "هل الاعتماد على فترة خمسة أيام أم عشرة أيام هو المعتمد رسمياً لتقديم طلب الإجازة السنوية؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-016",
+      "policy_b_id": "HR-017",
+      "relationship": "conflict",
+      "evidence_a": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "تتطلب السياسة HR-016 الحصول على موافقة مسبقة قبل أداء أي عمل إضافي، بينما تسمح السياسة HR-017 بأداء العمل الإضافي أولاً ثم طلب الموافقة لاحقاً. هذان الحكمان متعارضضان بشكل مباشر بشأن توقيت طلب الموافقة.",
+      "conditions_and_exceptions": "نطاق التطبيق في القواعد يشمل الموظفين المشمولون بإجراء العمل الإضافي، وتتطلب HR-016 استثناء في الحالات الطارئة بينما لا توجد استثناءات محددة في HR-017.",
+      "clarification_needed": "هل يجب الحصول على موافقة مسبقة كقاعدة عامة أم يُسمح بطلبها لاحقاً خلال يومي عمل؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-018",
+      "policy_b_id": "HR-019",
+      "relationship": "conflict",
+      "evidence_a": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "يوجد تعارض في وقت بداية الدوام المرن المسموح به؛ حيث تحدد الأولى البدء بين 7:00 و9:00، بينما تحدد الثانية البدء بين 8:00 و10:00 صباحاً.",
+      "conditions_and_exceptions": "تتداخل الفترات بين الساعة 8:00 و9:00 صباحاً فقط، بينما تختلف الساعات الأخرى.",
+      "clarification_needed": "هل يتم توحيد نطاق وقت بداية الدوام المرن ليكون فترة زمنية واحدة؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    }
+  ],
+  "unclear_findings": [
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-010",
+      "relationship": "conflict",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "توجد معارضة واضحة بين المدد الزمنية المطلوبة لتقديم طلب الإجازة السنوية حيث تحدد إحداهما خمسة أيام والأخرى عشرة أيام عمل.",
+      "conditions_and_exceptions": "تتطلب السياسة HR-010 عشرة أيام كحد أدنى للإشعار دون تحديد استثناءات واضحة تتعارض مع المدة الأقصر في قواعد أخرى.",
+      "clarification_needed": "هل المدة المعتمدة لتقديم طلب الإجازة السنوية هي خمسة أيام أم عشرة أيام عمل؟",
+      "verified": false,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": false,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      },
+      "human_review_reason": "Invented/unrequested or duplicate pair, ID mismatch, or evidence quotation failed exact-text validation."
+    }
+  ],
+  "comparisons": [
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-002",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "explanation": "يمكن تطبيق السياستين معاً حيث تحدد الأولى ساعات العمل الرسمية بينما تتيح الثانية فترة سماح للتأخير ضمن شروط محددة دون تعارض مع الأساس.",
+      "conditions_and_exceptions": "تنطبق السياسة على جميع الموظفين بدوام كامل، مع استثناء بعض الوظائف التشغيلية المحددة في السياسة الأولى.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-003",
+      "relationship": "compatible",
+      "evidence_a": "الالتزام بتسجيل الحضور والانصراف خلال ساعات العمل.",
+      "evidence_b": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "explanation": "تتكامل السياستان حيث تحدد الأولى إطار ساعات العمل وتلزم الثانية بطريقة وآلية تسجيل الحضور والانصراف خلال تلك الأوقات.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع وجود استثناء في حالة تعطل النظام.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-004",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "يمكن الجمع بين السياستين، إذ يلتزم الموظف بساعات العمل الرسمية المحددة حتى عند العمل عن بُعد وفق الضوابط والموافقات.",
+      "conditions_and_exceptions": "تطبق على الوظائف التي يمكن تنفيذ مهامها عن بُعد وبموافقة المدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-005",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "explanation": "تتفق السياستان تماماً، حيث يعتبر يوم الخميس ضمن أيام العمل الرسمية وتؤكد السياسة الثانية على ضرورة الحضور لمقر العمل فيه.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين، والاستثناءات تتطلب موافقة مدير الموارد البشرية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-006",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "explanation": "يمكن اتباع السياستين معاً حيث تنظم الأولى ساعات العمل وتسمح الثانية بالعمل عن بُعد يوم الخميس بشرط الالتزام بتلك الساعات والموافقة.",
+      "conditions_and_exceptions": "تطبق على الموظفين الذين يمكن تنفيذ مهامهم عن بُعد بشرط موافقة المدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-007",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "يمكن تطبيق الساعتين معاً؛ حيث تحدد الأولى أوقات العمل الرسمية، بينما تنظم الثانية إمكانية العمل عن بُعد ضمن شروط محددة دون تعارض مع الأوقات.",
+      "conditions_and_exceptions": "نطاق التطبيق يشمل جميع الموظفين بدوام كامل لساعات العمل، والوظائف التي يمكن تنفيذ مهامها عن بُعد لسياسة العمل عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-008",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "explanation": "السياسة الأولى تحدد ساعات العمل، والثانية تنظم آلية تقديم طلبات العمل عن بُعد، ويمكن الالتزام بهما معاً.",
+      "conditions_and_exceptions": "تطبق ساعات العمل على جميع الموظفين بدوام كامل، وطلب العمل عن بُعد يشمل جميع المؤهلين له بشرط موافقة المدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "الالتزام بتسجيل الحضور والانصراف خلال ساعات العمل.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "موضوع ساعات العمل وإجراءات الإجازة السنوية متوازيان ولا يتعارضان، إذ يمكن للموظف طلب إجازة سنوية وفق الإجراءات مع الالتزام بساعات العمل في الأيام العادية.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع ضرورة توفر رصيد وموافقة المدير المباشر للإجازة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-010",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "لا يوجد تعارض بين تحديد ساعات العمل الرسمية وبين مدة الإشعار المطلوبة لطلب الإجازة السنوية.",
+      "conditions_and_exceptions": "تطبق القواعد على جميع الموظفين بدوام كامل ولطلبات الإجازة السنوية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "تنظم السياسة الأولى ساعات العمل العامة، بينما تتعامل الثانية مع حالات الغياب المرضي الطارئ، ويمكن تطبيق الاثنتين دون تداخل تناقضي.",
+      "conditions_and_exceptions": "تشمل جميع الموظفين، مع استثناء حالات التعذر المسبق للإبلاغ عن المرض.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسة الأولى تتعلق بساعات العمل الرسمية، بينما السياسة الثانية تتعلق بترحيل رصيد الإجازة السنوية. الموضوعان غير مرتبطين ويمكن تطبيق السياسات معا دون تعارض.",
+      "conditions_and_exceptions": "تطبق ساعات العمل على جميع الموظفين بدوام كامل، بينما يطبق ترحيل الإجازات على جميع الموظفين مع شروط استخدام الرصيد خلال الربع الأول واستثناءات التمديد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "يمكن تطبيق الاستئذان اليومي خلال ساعات العمل الرسمية دون تعارض، حيث تتيح السياسة الثانية أخذ استئذان محدد المدة بموافقة المدير المباشر.",
+      "conditions_and_exceptions": "ساعات العمل الرسمية من الأحد إلى الخميس من 8 صباحاً إلى 4 مساءً، والاستئذان لا يتجاوز ساعتين في اليوم مع تسجيل المدة والسبب.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "الحد الشهري لطلبات الاستئذان يتوافق تماماً مع ساعات العمل الرسمية، إذ يمكن للموظف تنظيم أوقات استئذانه بما لا يتجاوز الحد المسموح به شهرياً خلال ساعات العمل.",
+      "conditions_and_exceptions": "الالتزام بساعات العمل الرسمية، وبحد أقصى ثلاثة طلبات استئذان شهرياً مع استثناءات للموارد البشرية لظرف طارئ.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "الالتزام بتسجيل الحضور والانصراف خلال ساعات العمل.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "إجراءات الإبلاغ عن الغياب متوافقة مع الالتزام بساعات العمل وتسجيل الحضور، حيث تحدد السياسة الثانية آلية التعامل عند توقع عدم التمكن من الحضور قبل بداية الدوام.",
+      "conditions_and_exceptions": "تسجيل الحضور والانصراف خلال ساعات العمل، والإبلاغ مسبقاً عن الغياب أو في أقرب وقت ممكن عند التعذر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "العمل الإضافي يتسق مع ساعات العمل الرسمية، حيث يُؤدى خارج ساعات العمل الرسمية مع وجوب الحصول على موافقة مسبقة وتوثيق الساعات.",
+      "conditions_and_exceptions": "الالتزام بساعات العمل الرسمية للأيام العادية، والعمل الإضافي يخضع للموافقة المسبقة للموظفين المشمولين بالإجراء.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياستان متوافقتان ويمكن تطبيقهما معاً؛ حيث تحدد الأولى ساعات العمل الرسمية الأساسية بينما تنظم الثانية آلية وشروط أداء العمل الإضافي واعتماده والذي يتم عادة خارج ساعات العمل الرسمية.",
+      "conditions_and_exceptions": "نطاق الأولى يشمل جميع الموظفين بدوام كامل، والثانية تخص الموظفين المشمولين بإجراء العمل الإضافي مع وجوب تقديم السبب وعدد الساعات.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-018",
+      "relationship": "conflict",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "يوجد تعارض بين ساعات العمل الرسمية الثابتة المحددة من 8:00 صباحاً إلى 4:00 مساءً في السياسة الأولى وبين السماح ببدء الدوام من الساعة 7:00 صباحاً في سياسة الدوام المرن، حيث يتعارض وقت الحضور المبكر مع الإطار الزمني الرسمي الثابت لجميع الموظفين بدوام كامل ما لم تُستثنى الفئات المرنة بشكل صريح.",
+      "conditions_and_exceptions": "نطاق HR-001 يطبق على جميع الموظفين بدوام كامل، بينما نطاق HR-018 يقتصر على الموظفين المعتمد لهم الدوام المرن مع استثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "هل تُعتبر سياسة الدوام المرن استثناءً رسمياً ومعتمداً يغني المشمولين بها عن الالتزام بساعات العمل الثابتة الواردة في HR-001؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-019",
+      "relationship": "conflict",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "تتعارض السياسة الأولى التي تحدد نهاية الدوام الساعة 4:00 مساءً مع سياسة الدوام المرن التي تتيح لجميع الموظفين بدء الدوام حتى الساعة 10:00 صباحاً، مما يعني امتداد العمل حتى الساعة 6:00 مساءً لإكمال الثماني ساعات، وهو ما يتناقض مع ساعات العمل الرسمية المحددة.",
+      "conditions_and_exceptions": "نطاق HR-001 يشمل جميع الموظفين بدوام كامل، ونطاق HR-019 يشمل جميع الموظفين بدون استثناءات محددة في القاعدة.",
+      "clarification_needed": "هل تم تعديل ساعات العمل الرسمية لتتوافق مع إمكانية بدء الدوام حتى الساعة 10:00 صباحاً لجميع الموظفين؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-001",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "ساعات العمل الرسمية من الأحد إلى الخميس، من الساعة 8:00 صباحاً إلى 4:00 مساءً.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياستان متوافقتان تماماً وتتكاملان؛ حيث تحدد الأولى الإطار الزمني لساعات العمل الرسمية، وتلزم الثانية الموظفين العاملين عن بُعد بالتواجد والتواصل خلال تلك الساعات دون أي تناقض.",
+      "conditions_and_exceptions": "نطاق الأولى يشمل جميع الموظفين بدوام كامل، والثانية تخص العاملين عن بُعد مع إمكانية الاتفاق مسبقاً على فترات تركيز لا تتطلب الرد الفوري.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-003",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "explanation": "السياستان متوافقتان ويمكن اتباعهما معاً؛ الأولى تحدد فترة سماح محددة للتأخير لا تحتسب مخالفة ضمن شروط معينة، بينما تنظم الثانية الآلية التقنية لتسجيل الحضور والانصراف عبر النظام المعتمد.",
+      "conditions_and_exceptions": "تنطبق السياستان على جميع الموظفين بدوام كامل مع شروط استخدام فترة السماح بحد أقصى 3 مرات شهرياً، واستثناءات تعطل النظام المذكورة في HR-003.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-004",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "السياسيتان متوافقتان، حيث تتعلق الأولى بفترة السماح بالتأخير للموظفين في مقر العمل، بينما تتعلق الثانية بالعمل عن بُعد ولا تعارض قواعد الحضور والانصراف عندما يكون الموظف متواجداً في مقر العمل.",
+      "conditions_and_exceptions": "تنطبق فترة السماح على جميع الموظفين بدوام كامل بشرط ألا تتجاوز ثلاث مرات شهرياً، بينما ينطبق العمل عن بُعد على الوظائف المؤهلة بحد أقصى يومين أسبوعياً وبموافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-005",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "explanation": "السياسيتان متوافقتان؛ فترة السماح تنظم التأخير عند الحضور لمقر العمل، والحضور يوم الخميس إلزامي في مقر العمل، مما يعني أن فترة السماح يمكن تطبيقها في أيام الحضور بما في ذلك يوم الخميس إذا توافقت الشروط.",
+      "conditions_and_exceptions": "فترة السماح متاحة لجميع الموظفين بدوام كامل، والحضور يوم الخميس إلزامي لجميع الموظفين طوال ساعات العمل الرسمية دون استثناء إلا بموافقة مدير الموارد البشرية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-006",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "explanation": "السياسيتان تتعاملان مع جوانب مختلفة (الحضور في مقر العمل والتأخير مقابل العمل عن بُعد يوم الخميس)، وهما متنافستان في التطبيق الفعلي ليوم الخميس إذا كان الموظف يعمل عن بُعد (إذ لا توجد بداية دوام تقليدية في المقر)، لكنهما لا تتعارضان صراحة كقواعد تنظيمية عامة لكون العمل عن بُعد اختيارياً وبموافقة.",
+      "conditions_and_exceptions": "فترة السماح تخص دوام مقر العمل، والعمل عن بُعد يتطلب موافقة المدير المباشر قبل بداية اليوم.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-007",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "السياسيتان متوافقتان، حيث تنظم الأولى التأخير عند الحضور وتهتم الثانية بتحديد الحد الأعلى لأيام العمل عن بُعد، ولا تعارض بين التواجد في المكتب مع فترة السماح وأيام العمل عن بُعد.",
+      "conditions_and_exceptions": "فترة السماح لجميع الموظفين بدوام كامل، والعمل عن بُعد للوظائف المؤهلة وبحد أقصى ثلاثة أيام بناءً على الطلب واحتياج العمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-008",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "explanation": "السياسيتان متوافقتان، إحداهما تخص الحضور والانصراف (فترة السماح) والأخرى تنظم إجراءات تقديم طلبات العمل عن بُعد، ولا يوجد تعارض بين إجراءات الطلب وقواعد الحضور.",
+      "conditions_and_exceptions": "تطبق فترة السماح على دوام المقر، وتقديم طلب العمل عن بُعد يتم قبل يوم واحد على الأقل مع اشتراط موافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "السياسات تتعامل مع مواضيع منفصلة (فترة السماح للحضور وطلب الإجازة السنوية) ويمكن تطبيقها معاً دون تعارض.",
+      "conditions_and_exceptions": "تطبق فترة السماح بحد أقصى ثلاث مرات شهرياً لجميع الموظفين بدوام كامل، بينما يقدم طلب الإجازة السنوية قبل خمسة أيام لجميع الموظفين.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-010",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "السياسات تتناول موضوعين مختلفين (فترة السماح للحضور ومدة الإشعار بالإجازة السنوية) ويمكن اتباعهما معاً.",
+      "conditions_and_exceptions": "تنطبق فترة السماح على الدوام الكامل بحد أقصى ثلاث مرات شهرياً، بينما تتطلب الإجازة إشعاراً بعشرة أيام.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "سياسة فترة السماح للتأخير وسياسة الإجازة المرضية تتعاملان مع حالات مختلفة ولا تعيق إحداهما الأخرى.",
+      "conditions_and_exceptions": "فترة السماح للتأخير البسيط تحدد بثلاث مرات شهرياً، بينما الإجازة المرضية ترتبط بحالة المرض وإبلاغ المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسات تتناول مجالات مختلفة تماماً (الحضور والانصراف وتدوير رصيد الإجازات) ويمكن تطبيقها معاً.",
+      "conditions_and_exceptions": "لا توجد متطلبات متداخلة بين الحضور المتأخر وترحيل رصيد الإجازات.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "فترة السماح تتعلق بالتأخير الصباحي المحدود، بينما الاستئذان يتعلق بساعات محددة خلال اليوم وتتطلب موافقة، وهما متطابقتان وغير متعارضتين.",
+      "conditions_and_exceptions": "فترة السماح تمنح بشروط محددة للتأخير الصباحي، والاستئذان يتطلب طلب وموافقة مسبقة للمدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسات تتناول مواضيع مختلفة (فترة السماح بالتأخير والاستئذان)، ويمكن للموظف الاستفادة منهما معاً دون تعارض.",
+      "conditions_and_exceptions": "تطبق فترة السماح لجميع الموظفين بدوام كامل بحد أقصى ثلاث مرات شهرياً باستثناء الوظائف ذات الحضور المحدد، بينما يسمح بثلاثة طلبات استئذان كحد أقصى مع جواز طلب استثناء إضافي للظروف الطارئة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "فترة السماح تخص التأخير البسيط ضمن حدود محددة، بينما الإبلاغ عن الغياب يتعلق بعدم الحضور نهائياً، وهما موضوعان منفصلان ومتوافقان.",
+      "conditions_and_exceptions": "فترة السماح لجميع الموظفين بدوام كامل (باستثناء الوظائف ذات الحضور المحدد)، وإبلاغ الغياب واجب على جميع الموظفين قبل بداية الدوام أو في أقرب وقت ممكن عند التعذر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تنظم التأخير الصباحي البسيط، بينما الثانية تنظم الموافقة المسبقة على العمل الإضافي، ويمكن اتباع الاثنتين معاً.",
+      "conditions_and_exceptions": "فترة السماح تطبق على جميع الموظفين بدوام كامل، والعمل الإضافي يطبق على الموظفين المشمولين بإجراء العمل الإضافي مع استثناء الحالات الطارئة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "تتعلق السياسة الأولى بوقت بداية الدوام وفترة السماح بالتأخير، بينما تتعلق الثانية باعتماد العمل الإضافي بعد تنفيذه، وهما مجالان غير متداخلين.",
+      "conditions_and_exceptions": "تطبق فترة السماح على جميع الموظفين بدوام كامل، ويطبق اعتماد العمل الإضافي بعد تنفيذه على الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-018",
+      "relationship": "conflict",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "توجد حالة غير واضحة أو تعارض محتمل إذا طبق الدوام المرن؛ حيث إن فترة السماح مرتبطة ببداية الدوام الثابتة (15 دقيقة بعد بداية الدوام)، بينما الدوام المرن يتيح للموظف بدء دوامه في أي وقت بين 7:00 و9:00 صباحاً، مما يجعل احتساب بداية الدوام وفترة السماح مبكراً أو متأخراً غير محدد المعالم.",
+      "conditions_and_exceptions": "فترة السماح لجميع الموظفين بدوام كامل (باستثناء الوظائف ذات الحضور المدد)، والدوام المرن يشمل الموظفين المعتمد لهم مع استثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "كيف تُحتسب فترة السماح بالتأخير (15 دقيقة) للموظفين المشمولين بالدوام المرن والذين يبدؤون عملهم في أوقات متفاوتة بين 7:00 و9:00 صباحاً؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسيتان متكاملتان؛ إذ تتيح سياسة الدوام المرن للموظف اختيار وقت بداية الدوام بين 8:00 و10:00 صباحاً، وتمنح سياسة فترة السماح فترة سماح مدتها 15 دقيقة بعد الوقت المحدد لبداية الدوام.",
+      "conditions_and_exceptions": "تنطبق فترة السماح على الموظفين بدوام كامل بحد أقصى ثلاث مرات شهرياً، مع عدم تطبيقها على الوظائف ذات الحضور المحدد مسبقاً، بينما يتطلب الدوام المرن إكمال ثماني ساعات عمل وتسجيل وقت البداية والنهاية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-002",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "تُمنح فترة سماح مدتها 15 دقيقة بعد بداية الدوام، بحد أقصى ثلاث مرات خلال الشهر.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "يمكن اتباع السياسيتين معاً دون تعارض؛ ففترة السماح تخص التأخير في الحضور، بينما تتعلق السياسة الأخرى بتوفر العاملين عن بُعد وحضور الاجتماعات.",
+      "conditions_and_exceptions": "تطبق فترة السماح بحد أقصى ثلاث مرات شهرياً، وتطبق متطلبات التوفر على الموظفين العاملين عن بُعد مع إمكانية الاتفاق مسبقاً على فترات تركيز.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-004",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "السياسيتان متوافقتان، حيث يتوجب على الموظف تسجيل حضوره وانصرافه عبر النظام سواء كان يعمل من مقر العمل أو عن بُعد ضمن الحد الأسبوعي المسموح به.",
+      "conditions_and_exceptions": "يتطلب العمل عن بُعد موافقة المدير المباشر وألا يتأثر سير العمل، وتسجيل الحضور والانصراف إلزامي لجميع الموظفين مع وجود استثناء عند تعطل النظام.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-005",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "explanation": "لا توجد أي معارضة بين وجوب تسجيل الحضور والانصراف وبين إلزاميّة الحضور إلى مقر العمل يوم الخميس؛ فالموظف يحضر يوم الخميس ويسجل حضوره وانصرافه عبر النظام.",
+      "conditions_and_exceptions": "تسجيل الحضور إلزامي للجميع، والحضور يوم الخميس إلزامي لجميع الموظفين مع استثناء بموافقة مدير الموارد البشرية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-006",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "explanation": "يمكن تطبيق السياستين معاً؛ إذ يُلزم الموظف بتسجيل الحضور والانصراف عبر النظام المعتمد بغض النظر عن مكانه، بما في ذلك عند عمله عن بُعد يوم الخميس بموافقة المدير.",
+      "conditions_and_exceptions": "العمل عن بُعد يوم الخميس يتطلب موافقة المدير المباشر، ويجب على الموظف الالتزام بتسجيل الحضور والانصراف بالنظام المعتمد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-007",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "يمكن تطبيق السياستين معاً حيث يلتزم الموظف بتسجيل الحضور والانصراف عبر النظام المعتمد بغض النظر عن مكان العمل سواء في مقر العمل أو عن بُعد.",
+      "conditions_and_exceptions": "نطاق التطبيق في HR-003 يشمل جميع الموظفين، بينما HR-007 يطبق على الوظائف التي يمكن تنفيذ مهامها عن بُعد وبموافقة المدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-008",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "explanation": "لا يوجد تعارض بين وجوب تسجيل الحضور والانصراف عبر النظام وبين تقديم طلب العمل عن بُعد، حيث يمكن للموظف أداء متطلبات النظام في كلا الحالين.",
+      "conditions_and_exceptions": "تسجيل الحضور مطلوب من جميع الموظفين، بينما تقديم طلب العمل عن بُعد يشمل المؤهلين له بشرط موافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "السياستان متوافقفتان؛ فالتسجيل عبر النظام يخص أيام العمل الفعلية، بينما الإجازة السنوية تعفي الموظف من الحضور خلال أيام إجازته المعتمدة.",
+      "conditions_and_exceptions": "تسجيل الحضور ينطبق على جميع الموظفين في أوقات الدوام، وطلب الإجازة يتطلب رصيداً وموافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-010",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "يمكن اتباع السياستين معاً دون تعارض، حيث تُنظم الأولى آلية إثبات الحضور، وتُنظم الثانية شروط ومدة الإشعار لطلب الإجازة.",
+      "conditions_and_exceptions": "تسجيل الحضور إلزامي لجميع الموظفين، وطلب الإجازة يخضع لشرطة مدة الإشعار وتوفر الرصيد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "السياستان متوافقتان، إذ يغطي تسجيل الحضور والانصراف أيام العمل الاعتيادية، بينما تغطي الإجازة المرضية حالات الغياب بعذر مبيّن.",
+      "conditions_and_exceptions": "التسجيل مطلوب من جميع الموظفين، والإجازة المرضية تتطلب إبلاغ المدير وتقديم المستندات اللازمة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسات تتناول مواضيع مختلفة (تسجيل الحضور والانصراف وترحيل رصيد الإجازة) ويمكن تطبيقها معاً دون تعارض.",
+      "conditions_and_exceptions": "نطاق التطبيق يشمل جميع الموظفين في كلا السياستين، ولا توجد قيود متداخلة تمنع تطبيق إحداهما عند اتباع الأخرى.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "السياسة الأولى تنظم تسجيل الحضور والانصراف بينما تنظم الثانية الاستئذان اليومي، ويمكن للموظف الالتزام بالاثنين معاً.",
+      "conditions_and_exceptions": "تسجيل الحضور والانصراف إلزامي لجميع الموظفين، والاستئذان يتطلب موافقة المدير المباشر وتسجيله.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسات تتناول مجالات مختلفة للحضور والاستئذان ولا يتعارض الحد الشهري للاستئذان مع وجوب تسجيل الحضور والانصراف.",
+      "conditions_and_exceptions": "تنطبق السياستان على جميع الموظفين وتتكاملان في تنظيم وقت العمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "إبلاغ المدير عند توقع غياب الموظف لا يتعارض مع القاعدة العامة لتسجيل الحضور والانصراف للأيام التي يحضر فيها.",
+      "conditions_and_exceptions": "تطبق السياستان على جميع الموظفين، وتتولى السياسة الثانية التعامل مع حالات عدم الحضور.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "تنظيم العمل الإضافي والحصول على موافقة مسبقة لا يتعارض مع وجوب تسجيل الحضور والانصراف عبر النظام المعتمد.",
+      "conditions_and_exceptions": "تسجيل الحضور والانصراف يشمل جميع الموظفين، بينما العمل الإضافي يخص الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسات متوافقة، حيث تتعلق الأولى بتسجيل الحضور والانصراف اليومي والثانية بإجراءات طلب العمل الإضافي، ويمكن تطبيق الاثنتين معاً دون أي تعارض.",
+      "conditions_and_exceptions": "تنطبق سياسة تسجيل الحضور على جميع الموظفين، بينما تنطبق سياسة العمل الإضافي على الموظفين المشمولين بإجراءاته.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "السياسات متوافقة؛ فسياسة الدوام المرن تتيح للموظف اختيار وقت البداية ضمن نطاق محدد، بينما توجب سياسة الحضور والانصراف تسجيل وقت البداية والنهاية عبر النظام.",
+      "conditions_and_exceptions": "الدوام المرن مخصص للموظفين المعتمد لهم ذلك باستثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسات متوافقة، حيث يتم تسجيل وقت البداية والنهاية الخاص بالدوام المرن عبر النظام المعتمد بما يتماشى مع متطلبات تسجيل الحضور.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين بشرط تسجيل وقت البداية والنهاية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-003",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف تسجيل الحضور والانصراف من خلال النظام المعتمد.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسات متوافقة، إذ إن التزام الموظف العامل عن بُعد بالتوافر وحضور الاجتماعات لا يتعارض مع وجوب تسجيل حضوره وانصرافه عبر النظام.",
+      "conditions_and_exceptions": "تسجيل الحضور يسري على جميع الموظفين، ومتطلبات التوافر تسري على الموظفين العاملين عن بُعد مع إمكانية الاتفاق على فترات تركيز.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-005",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "explanation": "السياسات متوافقة؛ حيث يمكن للموظف أخذ يومي العمل عن بُعد في أيام أخرى من الأسبوع، مع الالتزام بالحضور الإلزامي إلى مقر العمل يوم الخميس.",
+      "conditions_and_exceptions": "العمل عن بُعد بحد أقصى يومين بموافقة المدير المباشر وبشرط عدم تأثر العمل، والحضور يوم الخميس إلزامي لجميع الموظفين ولا يُستثنى منه إلا بموافقة مدير الموارد البشرية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-006",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "explanation": "السياسات متوافقة، حيث تسمح السياسة الأولى بالعمل عن بُعد بحد أقصى يومين في الأسبوع، وتسمح السياسة الثانية بالعمل عن بُعد يوم الخميس بموافقة المدير، ويمكن للموظف جعل أحد أيام العمل عن بُعد هو يوم الخميس ضمن الحد الأقصى المسموح به.",
+      "conditions_and_exceptions": "نطاق التطبيق يشمل الوظائف التي يمكن تنفيذ مهامها عن بُعد، ويشترط موافقة المدير المباشر وعدم تأثير سير العمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-007",
+      "relationship": "conflict",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "توجد تعارض بين السياسة الأولى التي تحدد الحد الأقصى للعمل عن بُعد بيومين في الأسبوع، والسياسة الثانية التي تسمح بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع.",
+      "conditions_and_exceptions": "كلا السياسيتين تنطبقان على الوظائف التي يمكن تنفيذ مهامها عن بُعد وتتطلبان موافقة المدير المباشر.",
+      "clarification_needed": "هل الحد الأقصى المعتمد للعمل عن بُعد هو يومان أم ثلاثة أيام في الأسبوع؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-008",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "explanation": "السياسات متوافقة، حيث تحدد الأولى الحد الأقصى لأيام العمل عن بُعد وتتطلب موافقة المدير، بينما تحدد الثانية آلية ومدة تقديم الطلب قبل موعده.",
+      "conditions_and_exceptions": "يتطلب تقديم الطلب قبل يوم عمل واحد على الأقل مع الحصول على موافقة المدير المباشر وألا يتأثر سير العمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "السياسات تتعامل مع مواضيع مختلفة تماماً (العمل عن بُعد مقابل الإجازة السنوية)، وبالتالي يمكن تطبيقها معاً دون تعارض.",
+      "conditions_and_exceptions": "السياسة الأولى تخص العمل عن بُعد والسياسة الثانية تخص طلبات الإجازة السنوية بشروطها الخاصة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-010",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "السياسات تتعامل مع مواضيع مختلفة (العمل عن بُعد والإجازة السنوية)، ولا يوجد تداخل تعارضي بين الحد الأقصى للعمل عن بُعد ومدة الإشعار للإجازة السنوية.",
+      "conditions_and_exceptions": "تنطبق كل سياسة على موضوعها المنفصل دون تأثير متبادل على القواعد الأساسية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "السياسات تتناول مواضيع مختلفة (العمل عن بُعد والإجازة المرضية) ويمكن اتباعها معاً دون تعارض.",
+      "conditions_and_exceptions": "تنطبق سياسة العمل عن بُعد على الوظائف القابلة للتنفيذ عن بُعد بحد أقصى يومين، بينما تنطبق سياسة الإجازة المرضية على جميع الموظفين مع وجوب الإبلاغ وتقديم المستند.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسات تتعلق بموضوعين منفصلين (العمل عن بُعد وترحيل رصيد الإجازة) وهما متوافقان.",
+      "conditions_and_exceptions": "العمل عن بُعد بحد أقصى يومين أسبوعياً بشروط محددة، وترحيل الإجازات بشرط الاستخدام خلال الربع الأول.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "يمكن للموظف الجمع بين العمل عن بُعد والاستئذان اليومي بشروط كل سياسة دون تضارب.",
+      "conditions_and_exceptions": "العمل عن بُعد بحد أقصى يومين، والاستئذان بحد أقصى ساعتين يومياً بعد موافقة المدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "الحد الأسبوعي للعمل عن بُعد والحد الشهري للاستئذان ينظمان جوانب مختلفة وغير متعارضة.",
+      "conditions_and_exceptions": "العمل عن بُعد يتطلب موافقة المدير وعدم التأثير على العمل، وطلبات الاستئذان مقيدة بثلاثة كحد أقصى شهرياً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "سياسة العمل عن بُعد وسياسة الإبلاغ عن الغياب تعالج موضوعين مستقلين ولا يوجد تعارض بينهما.",
+      "conditions_and_exceptions": "العمل عن بُعد يتم بحد أقصى يومين بشروط، بينما الإبلاغ عن عدم الحضور واجب قبل بداية الدوام.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "تتناول السياسة الأولى الحد الأسبوعي للعمل عن بُعد بينما تتناول السياسة الثانية الموافقة المسبقة على العمل الإضافي، فهما موضوعان منفصلان ويمكن تطبيق السياستين معاً دون تعارض.",
+      "conditions_and_exceptions": "تنطبق السياسة الأولى على الوظائف التي يمكن تنفيذ مهامها عن بُعد، وتنطبق السياسة الثانية على الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسة الأولى تختص بتنظيم العمل عن بُعد والأخرى تختص باعتماد العمل الإضافي بعد تنفيذه، وهما قاعدتان غير متعارضتين ويمكن للموظف الالتزام بهما.",
+      "conditions_and_exceptions": "تتطلب الأولى موافقة المدير المباشر للعمل عن بُعد، وتتطلب الثانية تقديم سبب العمل الإضافي وعدد الساعات خلال يومي عمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "يمكن للموظف الجمع بين العمل عن بُعد وساعات الدوام المرنة شريطة الالتزام بالشروط والضوابط لكلتا السياستين، حيث أنهما تتعاملان جوانب مختلفة من التنظيم الوظيفي.",
+      "conditions_and_exceptions": "تطبق السياسة الأولى بحد أقصى يومين أسبوعياً، وتستثني السياسة الثانية الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياستان متوافقتان حيث يمكن تطبيق العمل عن بُعد بحد أقصى يومين أسبوعياً بالتزامن مع قواعد بداية الدوام المرن لجميع الموظفين.",
+      "conditions_and_exceptions": "يشترط موافقة المدير المباشر للعمل عن بُعد وتسجيل وقت البداية والنهاية للدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-004",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد بحد أقصى يومين في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "تكمل السياسة الثانية سياسة العمل عن بُعد من خلال تحديد متطلبات التوفر والاتصال بوضوح للموظفين العاملين عن بُعد، وهما متطابقان تماماً في النطاق الموضوعي.",
+      "conditions_and_exceptions": "تنطبق على الموظفين العاملين عن بُعد مع جواز الاتفاق مسبقاً على فترات تركيز لا تتطلب الرد الفوري.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-006",
+      "relationship": "conflict",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "explanation": "تتعارض السياسة الأولى مع الثانية، حيث تمنع الأولى العمل عن بُعد يوم الخميس تماماً بينما تجيزه الثانية بموافقة المدير المباشر.",
+      "conditions_and_exceptions": "تنطبق السياسة الأولى على جميع الموظفين باستثناء من يحصل على موافقة مدير الموارد البشرية، بينما تجيز الثانية العمل عن بُعد بموافقة المدير المباشر.",
+      "clarification_needed": "هل تُلغي موافقة مدير الموارد البشرية الحظر المفروض يوم الخميس، وهل صلاحية المدير المباشر كافية وحدها؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-007",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "يمكن تطبيق السياستين معاً؛ حيث تتيح السياسة الثانية العمل عن بُعد لمدة تصل إلى ثلاثة أيام أسبوعياً بشرط ألا يكون من بينها يوم الخميس الذي تُقره السياسة الأولى كحضور إلزامي.",
+      "conditions_and_exceptions": "النطاق يشمل جميع الموظفين، ويجب الالتزام بحضور الخميس في مقر العمل واستغلال أيام العمل عن بُعد في بقية أيام الأسبوع.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-008",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "explanation": "السياسات متوافقة، فبينما تحدد السياسة الثانية آلية وموعد تقديم طلب العمل عن بُعد، توضح السياسة الأولى أن يوم الخميس مستثنى ولا يجوز طلب العمل عن بُعد فيه.",
+      "conditions_and_exceptions": "ينطبق تقديم الطلب بمدة كافية على أيام العمل عن بُعد الأخرى بخلاف يوم الخميس.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "السياسات متوافقة تماماً؛ لأن إحداهما تتناول الحضور الإلزامي يوم الخميس والأخرى تنظم تقديم طلبات الإجازات السنوية وهي مواضيع منفصلة.",
+      "conditions_and_exceptions": "تنطبق قواعد الإجازات بوجود رصيد وموافقة المدير دون تعارض مع متطلبات الحضور ليوم الخميس.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-010",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "السياسات متوافقة؛ حيث تتعلق السياسة الأولى بإلزامية الحضور مقر العمل يوم الخميس، بينما تتعلق السياسة الثانية بمدة الإشعار المطلوبة للإجازة السنوية، ولا يوجد تداخل سلبي بينهما.",
+      "conditions_and_exceptions": "الالتزام بمدة الإشعار للإجازات لا يتعارض مع قاعدة الحضور الإلزامي يوم الخميس في الأيام العادية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "السياسات متوافقة؛ إحداهما تلزم الحضور إلى مقر العمل يوم الخميس والأخرى تنظم إجراءات الإبلاغ عن الإجازة المرضية، ويمكن تطبيق الإثنتين معاً دون تعارض.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين. الشروط تشمل الحضور يوم الخميس وإبلاغ المدير عند المرض، والاستثناءات تتطلب موافقة مدير الموارد البشرية لعدم الحضور أو الإبلاغ الفوري عند التعذر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسات تتعامل مع مواضيع مختلفة (العمل من المقر يوم الخميس وترحيل رصيد الإجازات السنوية) ولا يوجد أي تداخل يمنع تطبيق كلتيهما.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين مع شروط استخدام الرصيد المرحل في الربع الأول واستثناءات اعتماد الموارد البشرية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "يمكن للموظف طلب استئذان في أي يوم عمل بما في ذلك يوم الخميس، شريطة موافقة المدير المباشر، وبالتالي السياسات متوافقة وليست متعارضة.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين خلال ساعات العمل الرسمية مع وجوب موافقة المدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسات متوافقة؛ إحداهما تحدد إلزامية الحضور يوم الخميس والأخرى تنظم الحد الشهري لطلبات الاستئذان دون تعارض بينهما.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين، ويُحتسب كل طلب استئذان تمت الموافقة عليه ضمن الحد الشهري.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسات متوافقة؛ إحداهما تلزم الحضور يوم الخميس والأخرى تنظم إجراءات الإبلاغ عن الغياب في حال عدم التمكن من الحضور.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين مع شروط إبلاغ المدير المباشر واستثناءات حالات التعذر المسبق.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تلزم الحضور لمقر العمل يوم الخميس، والسياسة الثانية تتطلب موافقة مسبقة للعمل الإضافي؛ ويمكن تطبيق الاثنين معاً دون تعارض.",
+      "conditions_and_exceptions": "تنطبق السياسة الأولى على جميع الموظفين لحضور مقر العمل يوم الخميس، وتنطبق السياسة الثانية على الموظفين المشمولين بإجراء العمل الإضافي شريطة الحصول على موافقة مسبقة أو توثيق الحالات الطارئة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "الحضور يوم الخميس بمقر العمل لا يتعارض مع إمكانية طلب اعتماد العمل الإضافي بعد تنفيذه خلال المدة المحددة.",
+      "conditions_and_exceptions": "يجب حضور الموظفين لمقر العمل يوم الخميس، ويمكنهم أداء عمل إضافي وطلب الاعتماد خلال يومي عمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "الدوام المرن يحدد وقت بداية ونهاية اليوم العملي بإكمال ثماني ساعات، وهذا يتوافق مع الحضور الإلزامي إلى مقر العمل يوم الخميس ضمن ساعات العمل.",
+      "conditions_and_exceptions": "نطاق السياسة الأولى يشمل جميع الموظفين يوم الخميس، والسياسة الثانية تشمل الموظفين المعتمد لهم الدوام المرن والذين ليس لديهم وظائف ذات أوقات تغطية ثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "يمكن تطبيق وقت بداية الدوام المرن يوم الخميس مع الالتزام بالحضور الشخصي إلى مقر العمل في ذلك اليوم طوال ساعات العمل الرسمية.",
+      "conditions_and_exceptions": "تطبق السياسة الأولى على جميع الموظفين يوم الخميس في مقر العمل، والسياسة الثانية تنظم وقت بداية الدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-005",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجب على جميع الموظفين الحضور إلى مقر العمل يوم الخميس، ولا يسمح بالعمل عن بُعد في هذا اليوم.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسة الأولى تلزم بالحضور لمقر العمل يوم الخميس وتمنع العمل عن بُعد في ذلك اليوم، بينما السياسة الثانية تخص الموظفين العاملين عن بُعد؛ وبما أن الخميس ليس يوم عمل عن بُعد بحسب السياسة الأولى، فلا تعارض بينهما حيث تطبق السياسة الثانية في الأيام المسموح فيها بالعمل عن بُعد.",
+      "conditions_and_exceptions": "السياسة الأولى تنطبق على جميع الموظفين يوم الخميس في مقر العمل، والسياسة الثانية تخص الموظفين العاملين عن بُعد في أيام العمل عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-007",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "explanation": "يمكن تطبيق السياسات معا، حيث تتيح السياسة الأولى العمل عن بعد يوم الخميس بموافقة المدير، بينما تضع السياسة الثانية حدا أعلى بثلاثة أيام في الأسبوع مع موافقة المدير، ويمكن أن يكون يوم الخميس ضمن هذه الأيام الثلاثة.",
+      "conditions_and_exceptions": "نطاق التطبيق يشمل الموظفين الذين يمكن تنفيذ مهامهم عن بُعد، وتخضع الموافقة لاحتياج العمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-008",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "explanation": "السياسات متوافقة لأن تقديم طلب العمل عن بعد قبل يوم عمل واحد (الأربعاء ليوم الخميس) يتماشى مع شرط الحصول على موافقة المدير قبل بداية يوم الخميس.",
+      "conditions_and_exceptions": "تطبيق على الموظفين المؤهلين للعمل عن بُعد، مع إمكانية قبول الطلب العاجل في الظروف الطارئة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "السياسات تتناول موضوعين مختلفين (العمل عن بعد والإجازة السنوية) ويمكن اتباعهما معا دون تعارض.",
+      "conditions_and_exceptions": "تطبق سياسة الإجازات على جميع الموظفين بشرط توفر رصيد وموافقة المدير، وتطبق سياسة العمل عن بعد على الوظائف القابلة لذلك.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-010",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "السياسات تتناول مواضيع منفصلة (العمل عن بعد والإجازات) ولا تتعارض في التنفيذ.",
+      "conditions_and_exceptions": "تتطلب الإجازة السنوية إشعاراً بعشرة أيام، بينما يتعلق العمل عن بعد بيوم الخميس بموافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "السياسات تتعامل مع حالات مختلفة (العمل عن بعد والإجازة المرضية) ويمكن الالتزام بهما معاً.",
+      "conditions_and_exceptions": "الإجازة المرضية تطبق عند المرض وإبلاغ المدير، بينما العمل عن بعد يشترط إتاحة الموظف وحضور الاجتماعات.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسات تتناول مواضيع مختلفة (العمل عن بُعد يوم الخميس وترحيل رصيد الإجازة) ولا يوجد تعارض بينها حيث يمكن تطبيق الإثنتين معاً.",
+      "conditions_and_exceptions": "نطاق العمل عن بُعد يشمل جميع الموظفين القادرين على تنفيذ مهامهم عن بُعد بشرط موافقة المدير، بينما ترحيل الإجازات يطبق على جميع الموظفين بحد أقصى خمسة أيام.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "السياسات متوافقة، إذ يمكن للموظف العمل عن بُعد يوم الخميس مع إمكانية تقديم طلب استئذان في نفس اليوم أو أيام أخرى بموافقة المدير المباشر.",
+      "conditions_and_exceptions": "يتطلب العمل عن بُعد موافقة المدير والتواجد خلال ساعات العمل، بينما يتطلب الاستئذان عدم تجاوز ساعتين وتسجيله في النظام مع موافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسات لا تتعارض، حيث ينظم العمل عن بُعد يوم الخميس بينما تضع السياسة الأخرى حداً أقصى لطلبات الاستئذان الشهرية.",
+      "conditions_and_exceptions": "العمل عن بُعد يتطلب موافقة مسبقة وتواجداً، وطلبات الاستئذان محددة بثلاثة كحد أقصى شهرياً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسات تتناول مواضيع منفصلة (العمل عن بُعد والإبلاغ عن الغياب) ويمكن اتباع الإثنتين دون تعارض.",
+      "conditions_and_exceptions": "العمل عن بُعد يشترط الموافقة المسبقة، وإبلاغ الغياب يشترط الإخطار قبل بداية الدوام.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسات متوافقة ويمكن اتباعها معاً حيث تنظم الأولى العمل عن بُعد يوم الخميس والأخرى تنظم العمل الإضافي بموافقة مسبقة.",
+      "conditions_and_exceptions": "العمل عن بُعد يخص الموظفين المؤهلين بمهام عن بُعد، والعمل الإضافي يشمل الموظفين المشمولين بإجراءات العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسة الأولى تتعلق بالعمل عن بُعد يوم الخميس بموافقة مسبقة، بينما تتعلق الثانية باعتماد العمل الإضافي بعد تنفيذه. يمكن تطبيق الاثنتين معاً دون تعارض.",
+      "conditions_and_exceptions": "نطاق السياسة الأولى يخص الموظفين القادرين على العمل عن بُعد، والثانية تخص الموظفين المشمولين بالعمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "يمكن للموظف العمل عن بُعد يوم الخميس والالتزام بالدوام المرن في نفس الوقت دون تعارض.",
+      "conditions_and_exceptions": "تشمل السياسة الأولى موظفي العمل عن بُعد، وتشمل الثانية الموظفين المعتمد لهم الدوام المرن مع استثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف العمل عن بُعد يوم الخميس إذا حصل على موافقة المدير المباشر قبل بداية اليوم.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "العمل عن بُعد يوم الخميس يتوافق مع تطبيق وقت بداية الدوام المرن المحدد في السياسة الأخرى.",
+      "conditions_and_exceptions": "تطبق السياستان على الموظفين المؤهلين للعمل عن بُعد وجميع الموظفين للدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-006",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجب أن يكون الموظف متاحاً خلال ساعات العمل ويحضر الاجتماعات الافتراضية.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسة الأولى تشترط التوافر أثناء العمل عن بُعد يوم الخميس، والسياسة الثانية تفصل متطلبات التوفر والاتصال للعاملين عن بُعد، وهما متطابقتان وتتكاملان تماماً.",
+      "conditions_and_exceptions": "تطبق على الموظفين العاملين عن بُعد مع إمكانية الاتفاق مسبقاً على فترات تركيز.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-008",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "explanation": "تحدد السياسة الأولى الحد الأعلى لأيام العمل عن بُعد وثلاثة أيام كحد أقصى، بينما تحدد الثانية آلية تقديم الطلب قبل يوم واحد. ويمكن تطبيق الإجراءين معاً بسلاسة.",
+      "conditions_and_exceptions": "تتطلب موافقة المدير واحتياج العمل، مع جواز قبول الطلب العاجل في الظروف الطارئة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "السياسات تتناول مواضيع مختلفة (العمل عن بُعد والإجازات السنوية) ويمكن تطبيقها معاً دون تعارض.",
+      "conditions_and_exceptions": "تطبق سياسة العمل عن بُعد على الوظائف القابلة لذلك وبموافقة المدير، بينما تنطبق سياسة الإجازات على جميع الموظفين مع اشتراط توفر الرصيد والطلب المسبق.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-010",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "السياسات تنظم جوانب مختلفة للعمل (العمل عن بُعد والإجازات) ولا تتعارض أحكامها ويمكن للموظف الالتزام بهما.",
+      "conditions_and_exceptions": "العمل عن بُعد يشترط التقديم قبل بداية الأسبوع، والإجازة السنوية تشترط التقديم قبل عشرة أيام.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "العمل عن بُعد والإجازات المرضية مجالان منفصلان ولا يمنع أحدهما الآخر في حال حدوث المرض.",
+      "conditions_and_exceptions": "العمل عن بُعد يتطلب موافقة مسبقة وتقديم طلب قبل بداية الأسبوع، بينما الإجازة المرضية تتعلق بحالات طارئة أو مرضية مفاجئة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "تنظيم العمل عن بُعد وترحيل رصيد الإجازات موضوعان مستقلان تماماً ويمكن التعايش بينهما دون تداخل سلبي.",
+      "conditions_and_exceptions": "ترحيل الإجازات مشروط باستخدامها خلال الربع الأول، والعمل عن بُعد مشروط باحتياج العمل وموافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "الاستئذان اليومي وطلب العمل عن بُعد سياسات متوافقة، حيث يمكن للموظف الاستئذان خلال ساعات العمل سواء كان يعمل من المقر أو عن بُعد.",
+      "conditions_and_exceptions": "كلا السياسيتين تتطلبان موافقة المدير المباشر وتسجيل الإجراءات في النظام المعتمد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسة الأولى تتعلق بأيام العمل عن بُعد والثانية تنظم طلبات الاستئذان الشهرية. يمكن للموظف الاستفادة من أيام العمل عن بُعد وتقديم طلبات الاستئذان دون تعارض بينهما حيث يتناولان موضوعين مختلفين.",
+      "conditions_and_exceptions": "نطاق التطبيق للعمل عن بُعد يشمل الوظائف القابلة للتنفيذ عن بُعد، والاستئذان يشمل جميع الموظفين بحد أقصى ثلاثة طلبات شهرياً مع إمكانية موافقة الموارد البشرية على طلب إضافي لظرف طارئ.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسة الأولى تنظم العمل عن بُعد والثانية تتعلق بإجراءات الإبلاغ عن الغياب. لا يوجد تضاريس بينهما ويمكن تطبيق متطلبات الإبلاغ عن الغياب بغض النظر عن مكان تأدية العمل.",
+      "conditions_and_exceptions": "العمل عن بُعد يتطلب موافقة المدير وتقديم الطلب قبل بداية الأسبوع، وإبلاغ الغياب يتم قبل بداية الدوام عبر الوسيلة المعتمدة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تتعلق بالعمل عن بُعد والثانية تخص الموافقة على العمل الإضافي. الموضوعان مستقلان ويمكن للموظف العامل عن بُعد أداء عمل إضافي مع مراعاة الحصول على الموافقات اللازمة.",
+      "conditions_and_exceptions": "العمل عن بُعد يتطلب موافقة المدير وتقديم الطلب قبل الأسبوع، والعمل الإضافي يتطلب موافقة مسبقة وتوثيق الساعات.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسة الأولى تنظم أيام العمل عن بُعد والثانية تتعلق باعتماد العمل الإضافي بعد تنفيذه. لا يوجد تعارض حيث ينظم كل منهما جانباً مختلفاً من جوانب العمل.",
+      "conditions_and_exceptions": "العمل عن بُعد يشمل الوظائف القابلة للتنفيذ عن بُعد، واعتماد العمل الإضافي يشمل الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "السياسة الأولى تتعلق بأيام العمل عن بُعد والثانية تنظم الدوام المرن. يمكن للموظف الجمع بين العمل عن بُعد والدوام المرن طالما استوفى شروط الأيام وساعات العمل المطلوبة.",
+      "conditions_and_exceptions": "العمل عن بُعد يتطلب موافقة مسبقة وتقديم الطلب قبل الأسبوع، والدوام المرن يتطلب تسجيل أوقات البداية والنهاية واستثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "يمكن تطبيق السياستين معاً حيث تنظم الأولى الحد الأقصى لأيام العمل عن بُعد بينما تنظم الثانية ساعات العمل المرنة للموظفين، ويمكن للموظف العامل عن بُعد الالتزام بساعات الدوام المرن المحددة.",
+      "conditions_and_exceptions": "نطاق التطبيق للسياسة الأولى يغطي الوظائف التي يمكن تنفيذ مهامها عن بُعد، ونطاق السياسة الثانية يغطي جميع الموظفين.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-007",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بالعمل عن بُعد لمدة تصل إلى ثلاثة أيام في الأسبوع بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسيتان متوافقتان، فالأولى تحدد شروط وأيام العمل عن بُعد، والثانية توضح التزامات الموظف بالتوفر وحضور الاجتماعات أثناء عمله عن بُعد.",
+      "conditions_and_exceptions": "تتطلب الأولى موافقة المدير المباشر وتقديم الطلب قبل بداية الأسبوع، وتسمح الثانية بفترات تركيز متفق عليها مسبقاً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-009",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "explanation": "كل سياسة تتعلق بنوع مختلف من الطلبات (العمل عن بُعد مقابل الإجازة السنوية)، وبالتالي يمكن للموظف اتباع الإجراءين بشكل مستقل دون تعارض.",
+      "conditions_and_exceptions": "لكل نظام مدة إشعار مختلفة (يوم عمل واحد للعمل عن بُعد وخمسة أيام للإجازة السنوية) وشروط خاصة بكل طلب.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-010",
+      "relationship": "conflict",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "توجد معارضة واضحة بين المدد الزمنية المطلوبة لتقديم طلب الإجازة السنوية حيث تحدد إحداهما خمسة أيام والأخرى عشرة أيام عمل.",
+      "conditions_and_exceptions": "تتطلب السياسة HR-010 عشرة أيام كحد أدنى للإشعار دون تحديد استثناءات واضحة تتعارض مع المدة الأقصر في قواعد أخرى.",
+      "clarification_needed": "هل المدة المعتمدة لتقديم طلب الإجازة السنوية هي خمسة أيام أم عشرة أيام عمل؟",
+      "verified": false,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": false,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      },
+      "human_review_reason": "Invented/unrequested or duplicate pair, ID mismatch, or evidence quotation failed exact-text validation."
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "السياسيتان تتعاملان مع حالات مختلفة تماماً (تقديم طلب عمل عن بُعد مسبق مقابل الإبلاغ عن إجازة مرضية طارئة)، وهما متنافستان أو متعايشتان دون تداخل سلبي.",
+      "conditions_and_exceptions": "تطبق قواعد الإبلاغ المرضي عند حدوث المرض وتعذر الحضور، بينما يخص العمل عن بُعد جدولة الأيام الاعتيادية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسات تتعامل مع مواضيع مختلفة (العمل عن بُعد وترحيل الإجازات) ولا توجد أي تعارضات بين تقديم طلب العمل عن بُعد وترحيل رصيد الإجازات.",
+      "conditions_and_exceptions": "نطاق السياسة الأولى يشمل الموظفين المؤهلين للعمل عن بُعد، بينما الثانية تشمل جميع الموظفين.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "العمل عن بُعد والاستئذان اليومي موضوعان مختلفان ويمكن تطبيق السياسات معاً دون تعارض.",
+      "conditions_and_exceptions": "يتطلب العمل عن بُعد طلباً قبل يوم عمل وموافقة المدير، ويتطلب الاستئذان موافقة المدير وتسجيل المدة والسبب.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسات تتناول موضوعين مختلفين وهما طلبات العمل عن بُعد والحد الشهري للاستئذان، وهما متوافقتان تماماً.",
+      "conditions_and_exceptions": "الالتزام بمدة الإشعار للعمل عن بُعد وحدود طلبات الاستئذان الشهري.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "موضوعا العمل عن بُعد والإبلاغ عن الغياب يخدمان حالات منفصلة ويمكن تطبيق القاعدتين معاً.",
+      "conditions_and_exceptions": "الإبلاغ عن الغياب يتعلق بعدم القدرة على الحضور تماماً بينما العمل عن بُعد يتعلق بأداء العمل من موقع آخر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "تتعلق إحدى السياسات بتقديم طلبات العمل عن بُعد والأخرى بالموافقة على العمل الإضافي، ويمكن اتباع الإجراءين معاً دون تداخل سلبي.",
+      "conditions_and_exceptions": "تتطلب كلتا السياسات موافقة المدير المباشر وتتبع نطاقاتها المحددة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسات تتناول مواضيع مختلفة (العمل عن بُعد مقابل العمل الإضافي) ويمكن تطبيقها معاً دون تداخل.",
+      "conditions_and_exceptions": "تتعلق الأولى بتقديم طلب العمل عن بُعد مسبقاً، بينما تتعلق الثانية باعتماد العمل الإضافي بعد تنفيذه.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "يمكن للموظف تقديم طلب العمل عن بُعد والالتزام بأوقات الدوام المرن في نفس اليوم.",
+      "conditions_and_exceptions": "تطبق السياسة الأولى على العاملين عن بُعد، والثانية على المعتمد لهم الدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسات متوافقة، حيث يمكن تنظيم موعد العمل عن بُعد مع تطبيق ساعات الدوام المرن المحددة.",
+      "conditions_and_exceptions": "تطبق أوقات الدوام المرن على جميع الموظفين، مع ضرورة الالتزام بتقديم طلب العمل عن بُعد مسبقاً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-008",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب العمل عن بُعد قبل يوم عمل واحد على الأقل من اليوم المطلوب.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "تحدد الأولى طريقة طلب العمل عن بُعد، وتحدد الثانية واجبات التوفر خلال العمل عن بُعد، ويمكن اتباعهما معاً.",
+      "conditions_and_exceptions": "تنطبق قواعد التوفر على الموظفين الموافق على عملهم عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-010",
+      "relationship": "conflict",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "explanation": "توجد معارضة مباشرة في المدة الزمنية المطلوبة لتقديم طلب الإجازة السنوية (خمسة أيام مقابل عشرة أيام)، مما يمنع تطبيق الاثنتين معاً على نفس الطلب.",
+      "conditions_and_exceptions": "تطبق كلتا السياسات على جميع الموظفين للإجازة السنوية مع اختلاف في فترة الإشعار المطلوبة.",
+      "clarification_needed": "هل الاعتماد على فترة خمسة أيام أم عشرة أيام هو المعتمد رسمياً لتقديم طلب الإجازة السنوية؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "السياسات متوافقة لأن الإجازة السنوية والإجازة المرضية تغطيان حالات مختلفة ولا يتعارضتان، حيث يمكن للموظف طلب إجازة سنوية مسبقاً أو إبلاغ مديره في حال المرض الطارئ.",
+      "conditions_and_exceptions": "تطبق السياسات على جميع الموظفين مع وجود شروط مختلفة للإبلاغ والتقديم.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسات متوافقة؛ إحداهما تنظم تقديم طلب الإجازة السنوية والأخرى تنظم ترحيل الرصيد المتبقي، ولا يوجد تعارض بين الإجراءين.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع شروط توفر الرصيد وضرورة استخدام الرصيد المرحل خلال الربع الأول.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "السياسات متوافقة، حيث تتعلق الأولى بالإجازة السنوية والثانية بالاستئذان الساعي اليومي، وهما نوعان مختلفان من الغياب أو الاستئذان المعتمد ولا يتعارضان.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع اشتراط موافقة المدير المباشر وتسجيل المدة والسبب.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسات متوافقة لأنها تتناول مواضيع منفصلة تتمثل في الإجازة السنوية والحد الأقصى لطلبات الاستئذان الشهرية.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع وجود حدود شهرية للاستئذان وشروط لتقديم الإجازة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسات متوافقة؛ الأولى تنظم طلب الإجازة السنوية المخططة مسبقاً، والأخرى تنظم الإبلاغ الفوري عند عدم التمكن من الحضور.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع اختلاف شروط الإبلاغ المسبق والطارئ.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تتعلق بطلب الإجازة السنوية والثانية تتعلق بالموافقة المسبقة على العمل الإضافي. الموضوعان مختلفان ويمكن تطبيق السياستين معاً دون تعارض.",
+      "conditions_and_exceptions": "نطاق السياسة الأولى يشمل جميع الموظفين، بينما نطاق السياسة الثانية يشمل الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "إحداهما تنظم الإجازات السنوية والأخرى تنظم اعتماد العمل الإضافي بعد تنفيذه. لا توجد تقاطعات أو تناقضات تمنع تطبيق الاثنتين.",
+      "conditions_and_exceptions": "السياسة الأولى تطبق على جميع الموظفين، والسياسة الثانية تطبق على الموظفين المشمولين بالعمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "تتعلق الأولى بتقديم طلب الإجازات السنوية والثانية بنطاق الدوام المرن، وهما موضوعان منفصلان تماماً ويمكن الالتزام بهما معاً.",
+      "conditions_and_exceptions": "الإجازات تنطبق على جميع الموظفين، بينما الدوام المرن ينطبق على الموظفين المعتمد لهم الدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسة الأولى تخص طلب الإجازة السنوية والثانية تخص وقت بداية الدوام المرن. لا يوجد تعارض بين تنظيم الإجازات وساعات بداية الدوام.",
+      "conditions_and_exceptions": "كلتا السياستين تطبق على جميع الموظفين في نطاقهما المحدد دون تداخل شروط منعكس.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-009",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يقدم الموظف طلب الإجازة السنوية قبل موعدها بخمسة أيام عمل على الأقل.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "تتحدث السياسة الأولى عن إجراءات طلب الإجازة السنوية، بينما تتحدث الثانية عن توفر الموظفين العاملين عن بُعد خلال ساعات العمل. السياستان متوافقتان.",
+      "conditions_and_exceptions": "السياسة الأولى تشمل جميع الموظفين، والسياسة الثانية تخص الموظفين العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-011",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "explanation": "السياسة الأولى تتعلق بمدة الإشعار للإجازة السنوية بينما السياسة الثانية تتعلق بالإجازة المرضية وإبلاغ المدير. يمكن تطبيق الاثنتين معاً دون تعارض.",
+      "conditions_and_exceptions": "تنطبق السياسات على جميع الموظفين، ولا يوجد تداخل تعارضي بين الإجازة السنوية والإجازة المرضية.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسة الأولى تحدد متطلبات تقديم طلب الإجازة السنوية، بينما السياسة الثانية تحكم ترحيل رصيد الإجازة. يمكن اتباع الإشعار المحدد عند الرغبة في استخدام الرصيد المرحل أو أي رصيد آخر.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين، ويشترط استخدام الرصيد المرحل خلال الربع الأول مع توفر رصيد وموافقة المدير.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "السياسة الأولى خاصة بالإجازات السنوية، والسياسة الثانية خاصة بالاستئذان اليومي لفترات قصيرة (ساعات). الموضوعان منفصلان ويمكن اتباعهما معاً.",
+      "conditions_and_exceptions": "كلا السياسطين تنطبقان على جميع الموظفين بموافقة المدير المباشر وبشروط مختلفة حسب نوع الانقطاع (أيام مقابل ساعات).",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسة الأولى تتعلق بالإجازات السنوية، والسياسة الثانية تتعلق بحدود الاستئذان الشهري. لا يوجد تعارض بين إشعار الإجازة السنوية وعدد طلبات الاستئذان.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع الالتزام بالإجراءات المحددة لكل نوع من الغياب الجزئي أو الكلي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسة الأولى تخص الإجازات السنوية المخططة مسبقاً بفترة إشعار، بينما السياسة الثانية تخص الإبلاغ الطارئ عن الغياب المفاجئ قبل بداية الدوام. الموضوعان متوافقان.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين، مع وجود استثناءات للحالات الطارئة المتعلقة بعدم التمكن من الحضور.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تتعلق بمدة الإشعار المسبق لطلب الإجازة السنوية، بينما تتعلق السياسة الثانية بطلب الموافقة على العمل الإضافي. الموضوعان مختلفان تماماً ويمكن تطبيق السياسات معاً دون تعارض.",
+      "conditions_and_exceptions": "تطبق سياسة الإجازات على جميع الموظفين بشرط توفر الرصيد وموافقة المدير المباشر، بينما تطبق سياسة العمل الإضافي على الموظفين المشمولين به مع وجود استثناء للحالات الطارئة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "كل سياسة تعالج موضوعاً مستقلاً تماماً (الإجازات السنوية مقابل اعتماد العمل الإضافي بعد تنفيذه)، ويمكن للموظف الالتزام بهما معاً.",
+      "conditions_and_exceptions": "تتطلب الإجازة السنوية إشعاراً قبل 10 أيام عمل وتوفر رصيد، بينما يسمح العمل الإضافي بطلب الاعتماد خلال يومين من انتهائه.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "السياسة الأولى تنظم تقديم طلبات الإجازة السنوية، والسياسة الثانية تنظم أوقات الدوام المرن. السياسات تتناول مجالات منفصلة ولا يتعارض تنفيذها.",
+      "conditions_and_exceptions": "الإجازة السنوية متاحة لجميع الموظفين، بينما الدوام المرن يستثني الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "لا يوجد تعارض بين مدة الإشعار للإجازة السنوية وقواعد وقت بداية الدوام المرن، حيث تغطي كل سياسة جانباً إدارياً مختلفاً.",
+      "conditions_and_exceptions": "الإجازات تتطلب 10 أيام عمل كحد أدنى للإشعار، والدوام المرن يحدد ساعات الحضور.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-010",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجب تقديم طلب الإجازة السنوية قبل موعدها بعشرة أيام عمل على الأقل.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "تنظم السياسة الأولى الإجازة السنوية بينما تنظم السياسة الثانية متطلبات التوفر للعاملين عن بُعد خلال ساعات العمل الاعتيادية. يمكن تطبيق القاعدتين معاً.",
+      "conditions_and_exceptions": "تطبق سياسة الإجازات على جميع الموظفين، بينما تخص سياسة التوفر العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-012",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "explanation": "السياسة الأولى تتعلق بالإجازة المرضية وإجراءات الإبلاغ عنها، بينما السياسة الثانية تتعلق بترحيل رصيد الإجازات السنوية. الموضوعان مختلفان ويمكن تطبيق السیاستین معاً دون تعارض.",
+      "conditions_and_exceptions": "تنطبق السياسات على جميع الموظفين في مجالات مختلفة (الإجازة المرضية وإجازة سنوية).",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "السياسة الأولى تحكم الإجازة المرضية وتغيب الموظف عن العمل بسبب المرض، بينما الثانية تحكم الاستئذان اليومي القصير خلال ساعات العمل. هما موضوعان منفصلان ويمكن اتباعهما معاً.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين مع ضرورة إبلاغ المدير المباشر في الحالتين وفق الإجراءات المحددة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "الإجازة المرضية تختلف عن طلبات الاستئذان الشهرية. يمكن للموظف الاستفادة من الإجازة المرضية وعند الحاجة الاستئذان ضمن الحد المسموح شهرياً دون تداخل.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسة الأولى خاصة بالإجازة المرضية وإرفاق المستند الداعم، والسياسة الثانية خاصة بإبلاغ الغياب. الإبلاغ عن المرض يندرج تحت إبلاغ الغياب ويمكن تطبيق الاثنين بشكل متوافق.",
+      "conditions_and_exceptions": "تنطبق على جميع الموظفين مع شروط إبلاغ المدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تتعلق بالإجازة المرضية وتغيب الموظف، بينما الثانية تتعلق بأداء العمل الإضافي للموظفين المشمولين به. الموضوعان مستقلان تماماً.",
+      "conditions_and_exceptions": "الإجازة المرضية تنطبق على جميع الموظفين، بينما العمل الإضافي ينطبق على الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسات تتناول موضوعين مختلفين (الإجازة المرضية والعمل الإضافي) ولا يوجد تعارض بينهما، حيث يمكن للموظف إبلاغ مديره عند المرض وفي نفس الوقت اتباع إجراءات العمل الإضافي في أوقات أخرى.",
+      "conditions_and_exceptions": "نطاق الأولى جميع الموظفين والثانية للمشمولين بالعمل الإضافي، ولا توجد قيود متداخلة تمنع تطبيق الاثنتين معاً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "السياسات متوافقة لأن الإجازة المرضية تتعلق بالغياب بسبب المرض، بينما الدوام المرن يتعلق بتحديد ساعات الحضور عندما يكون الموظف على رأس العمل.",
+      "conditions_and_exceptions": "نطاق الأولى جميع الموظفين، والثانية للمعتمد لهم الدوام المرن مع استثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "تتعلق إحداهما بالإجازة المرضية والأخرى بساعات البداية المرنة، وهما موضوعان منفصلان يمكن اتباعهما معاً.",
+      "conditions_and_exceptions": "نطاق السياسات يشمل جميع الموظفين دون تعارض في التطبيق.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-011",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يبلغ الموظف مديره المباشر عند عدم تمكنه من الحضور بسبب المرض، ويقدم المستند الداعم وفق الإجراء الداخلي.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "الإجازة المرضية تطبق عند عدم الحضور والمرض، بينما التوفر خلال ساعات العمل يطبق عندما يكون الموظف على رأس العمل عن بُعد، ولا يوجد تداخل تعارضي.",
+      "conditions_and_exceptions": "نطاق الأولى جميع الموظفين، والثانية الموظفون العاملون عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-013",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "explanation": "السياسات تتناول موضوعين مختلفين هما ترحيل رصيد الإجازات السنوية والاستئذان اليومي، ولا يوجد تعارض بينهما.",
+      "conditions_and_exceptions": "نطاق السياسات يشمل جميع الموظفين، ولا توجد شروط متداخلة تمنع الجمع بينهما.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياسات تغطي موضوعين مختلفين (ترحيل رصيد الإجازة والاستئذان الشهري) ويمكن تطبيقها معاً دون تعارض.",
+      "conditions_and_exceptions": "نطاق التطبيق لجميع الموظفين في كلا السياسيتين. شروط ترحيل الإجازة هي استخدامها خلال الربع الأول، وشروط الاستئذان ألا تتجاوز ثلاثة طلبات شهرياً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسات تتناول موضوعين مختلفين (ترحيل الإجازات والإبلاغ عن الغياب) ولا يوجد أي تداخل تعارضي بينهما.",
+      "conditions_and_exceptions": "تنطبق السياسات على جميع الموظفين، ولا تعارض في الشروط أو الاستثناءات الخاصة بكل موضوع.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "تتعلق السياسة الأولى بترحيل رصيد الإجازات وتتعلق الثانية بالموافقة المسبقة على العمل الإضافي، وهما موضوعان منفصلان يمكن الالتزام بهما معاً.",
+      "conditions_and_exceptions": "نطاق التطبيق يختلف جزئياً (جميع الموظفين مقابل الموظفين المشمولين بإجراء العمل الإضافي)، ولا يوجد تعارض مباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسة الأولى تخص ترحيل رصيد الإجازات والثانية تخص اعتماد العمل الإضافي بعد تنفيذه، وهما موضوعان مستقلان ولا يتداخلان.",
+      "conditions_and_exceptions": "نطاق التطبيق والشروط لكل سياسة مستقلة ولا تعارض بينهما.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "تتناول السياسة الأولى ترحيل الإجازات وتتناول الثانية الدوام المرن، وهما موضوعان متباينة وغير متعارضين.",
+      "conditions_and_exceptions": "نطاق الدوام المرن يقتصر على الموظفين المعتمد لهم، بينما ترحيل الإجازات لجميع الموظفين، ويمكن تطبيقها معاً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياستان تتناولان موضوعين مختلفين (ترحيل رصيد الإجازة وساعات الدوام المرن) ولا توجد أي تعارض بينهما، حيث يمكن للموظف الاستفادة من ترحيل الإجازات والالتزام بساعات الدوام المرن في آن واحد.",
+      "conditions_and_exceptions": "نطاق التطبيق يشمل جميع الموظفين في كلا السياستين، ولا توجد قيود متداخلة تمنع تطبيق الاثنتين معاً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-012",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يسمح بترحيل ما لا يزيد على خمسة أيام من رصيد الإجازة السنوية إلى السنة التالية.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسة الأولى تتعلق بترحيل الإجازات والثانية تتعلق بالتوفر أثناء العمل عن بُعد، وهما موضوعان منفصلان يمكن اتباعهما معاً دون أي تعارض.",
+      "conditions_and_exceptions": "سياسة ترحيل الإجازات تنطبق على جميع الموظفين بينما سياسة التوفر تنطبق على الموظفين العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-013",
+      "policy_b_id": "HR-014",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "evidence_b": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "explanation": "السياستان تتكاملان لتنظيم الاستئذان؛ الأولى تحدد الحد الأقصى لمدة الاستئذان اليومي (ساعتان) والثانية تحدد الحد الأقصى لعدد الطلبات في الشهر (ثلاثة طلبات)، ويمكن تطبيقها معا دون تعارض.",
+      "conditions_and_exceptions": "تتطلب موافقة المدير المباشر وتسجيل المدة والسبب في النظام، مع وجود استثناءات معتمدة للموارد البشرية والمدير المباشر.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-013",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسة الأولى تتعلق بالاستئذان اليومي والثانية تتعلق بالإبلاغ عن الغياب، وهما موضوعان منفصلان ولا يتعارضان.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين مع وجوب الإبلاغ المسبق أو في أقرب وقت ممكن عند الغياب.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-013",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تنظم الاستئذان اليومي والثانية تنظم العمل الإضافي، ويمكن الالتزام بالإجراءين معاً لكونهما يعالجان موضوعين مختلفين.",
+      "conditions_and_exceptions": "تتطلب موافقة المدير المباشر في الحالتين، مع وجود شروط لتوثيق الساعات والاستثناءات الطارئة في العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-013",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسات تتناول موضوعين مختلفين (الاستئذان اليومي والعمل الإضافي)، ولا يوجد أي تعارض بينهما حيث يمكن للموظف الالتزام بشروط الاستئذان وقواعد العمل الإضافي في آن واحد.",
+      "conditions_and_exceptions": "تنطبق سياسة الاستئذان على جميع الموظفين، بينما ينطبق العمل الإضافي على الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-013",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "تتعلق الأولى بطلب الاستئذان اليومي والثانية بنطاق الدوام المرن. يمكن للموظف الاستفادة من ساعات العمل المرنة وطلب الاستئذان ضمن الساعات المسموح بها دون تعارض.",
+      "conditions_and_exceptions": "الاستئذان يشمل جميع الموظفين بموافقة المدير، بينما الدوام المرن يشمل الموظفين المعتمد لهم ذلك باستثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-013",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسات متوافقة، حيث تنظم إحداهما مدد الاستئذان اليومي والأخرى وقت بداية الدوام المرن لجميع الموظفين، ويمكن تطبيق الاثنتين معاً دون تضارب.",
+      "conditions_and_exceptions": "تنطبق السياسات على جميع الموظفين مع ضرورة الالتزام بتسجيل الاستئذان وساعات العمل.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-013",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف طلب استئذان لا يتجاوز ساعتين في اليوم بعد موافقة المدير المباشر.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "تنظم السياسة الأولى الاستئذان اليومي وتنظم الثانية التوفر خلال ساعات العمل عن بُعد. يمكن للموظف أخذ استئذان موافق عليه ويكون متاحاً في باقي وقت العمل دون تعارض.",
+      "conditions_and_exceptions": "الاستئذان لجميع الموظفين بموافقة المدير، والتوفر يخص الموظفين العاملين عن بُعد مع وجود استثناء لفترات التركيز المتفق عليها مسبقاً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-014",
+      "policy_b_id": "HR-015",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "evidence_b": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "explanation": "السياسات تتناول جوانب مختلفة تماماً (الحد الشهري للاستئذان والإبلاغ عن الغياب) ولا يتعارض الالتزام بالحد الأقصى للاستئذان مع إجراءات الإبلاغ عن الغياب.",
+      "conditions_and_exceptions": "تنطبق السياسات على جميع الموظفين، مع إمكانية موافقة الموارد البشرية على طلب استئذان إضافي طارئ، وإبلاغ الغياب في أقرب وقت إن تعذر مسبقاً.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-014",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسة الأولى تنظم الحد الأقصى لطلبات الاستئذان الشهرية، بينما تنظم السياسة الثانية متطلبات الموافقة المسبقة على العمل الإضافي. الموضوعان مختلفان ويمكن تطبيق السياسات معا دون تعارض.",
+      "conditions_and_exceptions": "نطاق السياسة الأولى يطبق على جميع الموظفين، ونطاق السياسة الثانية يطبق على الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-014",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "تتناول السياسة الأولى استئذان الموظف بحد أقصى ثلاثة طلبات شهرياً، بينما تتناول السياسة الثانية إجرائية طلب اعتماد العمل الإضافي بعد تنفيذه. السياسات متوافقة وتتعامل مع مجالات منفصلة.",
+      "conditions_and_exceptions": "تطبق السياسة الأولى على جميع الموظفين، وتطبق السياسة الثانية على الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-014",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "تحدد السياسة الأولى الحد الأقصى لطلبات الاستئذان، بينما تحدد السياسة الثانية نطاق ومواعيد الدوام المرن. يمكن اتباع الاثنتين معاً دون تداخل أو تعارض.",
+      "conditions_and_exceptions": "السياسة الأولى تشمل جميع الموظفين، والسياسة الثانية تطبق على الموظفين المعتمد لهم الدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-014",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسة الأولى تتعلق بالحد الأقصى لطلبات الاستئذان، والسياسة الثانية تتعلق بوقت بداية الدوام المرن. الموضوعان مستقلان ويمكن الالتزام بهما معاً.",
+      "conditions_and_exceptions": "كلتا السياسيتين تطبق على جميع الموظفين في مجالات مختلفة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-014",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يسمح للموظف بثلاثة طلبات استئذان كحد أقصى خلال الشهر.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "تنظم السياسة الأولى الاستئذانات بحد أقصى ثلاثة شهرياً، بينما تنظم السياسة الثانية متطلبات التوفر وحضور الاجتماعات للعاملين عن بُعد. السياسات متوافقة.",
+      "conditions_and_exceptions": "السياسة الأولى لجميع الموظفين، والسياسة الثانية خاصة بالموظفين العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-015",
+      "policy_b_id": "HR-016",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "evidence_b": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "explanation": "السياسيتان تتناولان موضوعين مختلفين (الإبلاغ عن الغياب مقابل الموافقة على العمل الإضافي)، ويمكن للموظف الالتزام بهما معاً دون تعارض.",
+      "conditions_and_exceptions": "نطاق HR-015 يطبق على جميع الموظفين، بينما نطاق HR-016 يطبق على الموظفين المشمولين بإجراء العمل الإضافي.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-015",
+      "policy_b_id": "HR-017",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "السياسيتان تنظمان جوانب مختلفة تماماً (الغياب والعمل الإضافي) ولا يوجد تداخل تعارضي بينهما، ويمكن تطبيقهما معاً.",
+      "conditions_and_exceptions": "HR-015 يخص الغياب لجميع الموظفين، وHR-017 يخص طلبات العمل الإضافي للموظفين المشمولين.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-015",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "الإبلاغ عن الغياب قبل الدوام يتوافق تماماً مع نظام الدوام المرن؛ حيث يلتزم الموظف بالإبلاغ عن عدم الحضور بغض النظر عن وقت بداية دوامه المحتمل.",
+      "conditions_and_exceptions": "HR-015 يشمل جميع الموظفين، بينما HR-018 يطبق على الموظفين المعتمد لهم الدوام المرن باستثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-015",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسيتان متوافقتان، إذ يجب على الموظف إبلاغ مديره بتوقع عدم الحضور قبل بداية دوامه المرن بغض النظر عن الساعة التي كان سيختارها للبدء.",
+      "conditions_and_exceptions": "HR-015 ينطبق على جميع الموظفين، وHR-019 ينطبق على جميع الموظفين ضمن الدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-015",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجب على الموظف إبلاغ مديره المباشر قبل بداية الدوام عند توقع عدم تمكنه من الحضور.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله",
+      "explanation": "إبلاغ المدير بالغياب المسبق يسبق ساعات العمل ولا يتعارض مع متطلبات التوفر أثناء العمل عن بُعد.",
+      "conditions_and_exceptions": "HR-015 ينطبق على جميع الموظفين، وHR-020 ينطبق على الموظفين العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-016",
+      "policy_b_id": "HR-017",
+      "relationship": "conflict",
+      "evidence_a": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "evidence_b": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "explanation": "تتطلب السياسة HR-016 الحصول على موافقة مسبقة قبل أداء أي عمل إضافي، بينما تسمح السياسة HR-017 بأداء العمل الإضافي أولاً ثم طلب الموافقة لاحقاً. هذان الحكمان متعارضضان بشكل مباشر بشأن توقيت طلب الموافقة.",
+      "conditions_and_exceptions": "نطاق التطبيق في القواعد يشمل الموظفين المشمولون بإجراء العمل الإضافي، وتتطلب HR-016 استثناء في الحالات الطارئة بينما لا توجد استثناءات محددة في HR-017.",
+      "clarification_needed": "هل يجب الحصول على موافقة مسبقة كقاعدة عامة أم يُسمح بطلبها لاحقاً خلال يومي عمل؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-016",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "السياسة الأولى تتعلق بالحصول على موافقة للعمل الإضافي، بينما تتعلق السياسة الثانية بساعات الدوام المرن الأساسية. يمكن تطبيق الاثنتين معاً دون تعارض.",
+      "conditions_and_exceptions": "نطاق التطبيق لـ HR-016 هم الموظفون المشمولون بإجراء العمل الإضافي، ولـ HR-018 الموظفون المعتمد لهم الدوام المرن باستثناء الوظائف ذات أوقات التغطية الثابتة.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-016",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "تنظم السياسة الأولى الموافقة على العمل الإضافي بينما تنظم الثانية وقت بداية الدوام المرن. يمكن للموظف اتباع الإجراءات الخاصة بالعمل الإضافي مع الالتزام بأوقات الدوام المرن.",
+      "conditions_and_exceptions": "تطبق السياسة HR-016 على المشمولين بالعمل الإضافي والسياسة HR-019 على جميع الموظفين.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-016",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجب الحصول على موافقة المدير المباشر قبل أداء أي عمل إضافي.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسة الأولى تحدد شروط العمل الإضافي بينما تحدد الثانية متطلبات التوفر أثناء العمل عن بُعد. لا توجد تقاطعات تتعارض فيها القاعدتان.",
+      "conditions_and_exceptions": "تتعلق HR-016 بالعمل الإضافي وتتعلق HR-020 بالموظفين العاملين عن بُعد مع إمكانية الاتفاق على فترات تركيز.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-017",
+      "policy_b_id": "HR-018",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "evidence_b": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "explanation": "تتعلق السياسة الأولى بطلب اعتماد العمل الإضافي بعد تنفيذه، وتتعلق السياسة الثانية بترتيبات وقت الدوام المرن. يمكن تطبيق الاثنتين معاً.",
+      "conditions_and_exceptions": "تطبق على الموظفين المشمولين بالعمل الإضافي والدوام المرن على التوالي، مع استثناء الوظائف ذات التغطية الثابتة من الدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-017",
+      "policy_b_id": "HR-019",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "السياسات تتناول مواضيع مختلفة (العمل الإضافي والدوام المرن) ويمكن تطبيقها معاً دون تعارض.",
+      "conditions_and_exceptions": "نطاق التطبيق يشمل الموظفين المشمولين بإجراء العمل الإضافي وجميع الموظفين للدوام المرن.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-017",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف أداء العمل الإضافي أولاً ثم طلب موافقة المدير المباشر خلال يومي عمل من انتهائه.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسة الأولى تنظم العمل الإضافي والثانية تنظم التوفر خلال العمل عن بُعد، ويمكن للموظف الالتزام بهما معاً.",
+      "conditions_and_exceptions": "تطبق سياسة العمل الإضافي على المشمولين بها، وسياسة التوفر على الموظفين العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-018",
+      "policy_b_id": "HR-019",
+      "relationship": "conflict",
+      "evidence_a": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "evidence_b": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "explanation": "يوجد تعارض في وقت بداية الدوام المرن المسموح به؛ حيث تحدد الأولى البدء بين 7:00 و9:00، بينما تحدد الثانية البدء بين 8:00 و10:00 صباحاً.",
+      "conditions_and_exceptions": "تتداخل الفترات بين الساعة 8:00 و9:00 صباحاً فقط، بينما تختلف الساعات الأخرى.",
+      "clarification_needed": "هل يتم توحيد نطاق وقت بداية الدوام المرن ليكون فترة زمنية واحدة؟",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-018",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يجوز للموظف بدء دوامه بين الساعة 7:00 و9:00 صباحاً، على أن يكمل ثماني ساعات عمل.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "السياسة الأولى تتعلق بنطاق الدوام المرن والثانية بالتوفر أثناء العمل عن بُعد، ولا يوجد تضاد بينهما.",
+      "conditions_and_exceptions": "تطبق الأولى على المعتمد لهم الدوام المرن والثانية على العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    },
+    {
+      "policy_a_id": "HR-019",
+      "policy_b_id": "HR-020",
+      "relationship": "compatible",
+      "evidence_a": "يبدأ الدوام المرن لجميع الموظفين بين الساعة 8:00 و10:00 صباحاً، مع إكمال ثماني ساعات عمل.",
+      "evidence_b": "يجب على الموظف العامل عن بُعد أن يكون متاحاً عبر قنوات التواصل المعتمدة خلال ساعات عمله، وأن يحضر الاجتماعات المجدولة.",
+      "explanation": "يمكن تطبيق الدوام المرن والتوفر خلال ساعات العمل عن بُعد بشكل متوافق دون تعارض.",
+      "conditions_and_exceptions": "تطبق على جميع الموظفين في الدوام المرن وعلى العاملين عن بُعد.",
+      "clarification_needed": "",
+      "verified": true,
+      "model_response_received": true,
+      "validation": {
+        "both_ids_match_expected_pair": true,
+        "evidence_a_is_verbatim": true,
+        "evidence_b_is_verbatim": true,
+        "pair_returned_once": true
+      }
+    }
+  ],
+  "validation_note": "An audit is complete only when every expected unique pair has exactly one response with verified IDs and exact quotations, with no missing pairs or failed batches. Quotation/ID checks are structural and do not prove semantic correctness. No-conflict findings are not approvals.",
+  "generated_at": "2026-12-30T22:28:55.113012+00:00"
+}

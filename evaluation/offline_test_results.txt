@@ -1,0 +1,23 @@
+test_agent_prompt_has_exactly_six_required_headings (test_aref.ArefDeterministicTests.test_agent_prompt_has_exactly_six_required_headings) ... ok
+test_assessment_escalates_unverified_findings (test_aref.ArefDeterministicTests.test_assessment_escalates_unverified_findings) ... ok
+test_audit_pair_count_is_190_and_pairs_are_unique (test_aref.ArefDeterministicTests.test_audit_pair_count_is_190_and_pairs_are_unique) ... ok
+test_audit_without_gemini_keeps_190_failures_and_never_claims_complete (test_aref.ArefDeterministicTests.test_audit_without_gemini_keeps_190_failures_and_never_claims_complete) ... ok
+test_confirmed_draft_is_separate_and_does_not_modify_active_library (test_aref.ArefDeterministicTests.test_confirmed_draft_is_separate_and_does_not_modify_active_library) ... ok
+test_cosine_similarity (test_aref.ArefDeterministicTests.test_cosine_similarity) ... ok
+test_dataset_has_twenty_unique_active_records (test_aref.ArefDeterministicTests.test_dataset_has_twenty_unique_active_records) ... ok
+test_draft_requires_existing_server_side_review (test_aref.ArefDeterministicTests.test_draft_requires_existing_server_side_review) ... ok
+test_exact_id_lookup_does_not_invent_or_fuzzily_match (test_aref.ArefDeterministicTests.test_exact_id_lookup_does_not_invent_or_fuzzily_match) ... ok
+test_incomplete_review_cannot_be_saved_even_after_confirmation (test_aref.ArefDeterministicTests.test_incomplete_review_cannot_be_saved_even_after_confirmation) ... ok
+test_missing_model_comparisons_remain_visible_and_incomplete (test_aref.ArefDeterministicTests.test_missing_model_comparisons_remain_visible_and_incomplete) ... ok
+test_modification_passes_replacement_baseline_but_excludes_it_from_comparison (test_aref.ArefDeterministicTests.test_modification_passes_replacement_baseline_but_excludes_it_from_comparison) ... ok
+test_no_conflict_assessment_is_never_approval (test_aref.ArefDeterministicTests.test_no_conflict_assessment_is_never_approval) ... ok
+test_no_draft_without_explicit_confirmation (test_aref.ArefDeterministicTests.test_no_draft_without_explicit_confirmation) ... ok
+test_one_complete_policy_is_one_chunk_with_all_fields (test_aref.ArefDeterministicTests.test_one_complete_policy_is_one_chunk_with_all_fields) ... ok
+test_original_policy_text_and_metadata_are_present (test_aref.ArefDeterministicTests.test_original_policy_text_and_metadata_are_present) ... ok
+test_quote_validation_normalizes_whitespace_without_rewording (test_aref.ArefDeterministicTests.test_quote_validation_normalizes_whitespace_without_rewording) ... ok
+test_semantic_search_is_not_claimed_without_index (test_aref.ArefDeterministicTests.test_semantic_search_is_not_claimed_without_index) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.024s
+
+OK

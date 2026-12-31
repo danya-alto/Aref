@@ -1,0 +1,12 @@
+# Credentials and local runtime data
+.env
+.env.*
+!*.env.example
+data/drafts.jsonl
+data/audit_results.json
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
