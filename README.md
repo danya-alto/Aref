@@ -54,7 +54,6 @@ with `answer`, `sources`, and `needs_person`.
 
 ---
 
-Developed as part of the SDAIA LLM Applications course.
-
+Developed as part of the LLM Applications course at [SDAIA Academy](https://github.com/SDAIAAcademy).
 This project uses fictional HR policies for educational purposes.
 All AI-generated findings require human review.
